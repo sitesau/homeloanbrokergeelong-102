@@ -1,0 +1,18 @@
+{
+  "wheel_id": 123,
+  "structure": "umbrella",
+  "slug": "homeloanbrokergeelong-102",
+  "project": "home-loans-geelong-costs-h-102",
+  "parent_t1_ref": "homeloanbrokergeelong-001",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokergeelong.com.au",
+  "primary_kw": "home loans geelong costs",
+  "intended_url": "https://sitesau.github.io/homeloanbrokergeelong-102/",
+  "links": [
+    {
+      "target_url": "https://home-loans-geelong-h-150-7e6838.gitlab.io/",
+      "anchor": "home loans geelong",
+      "rel": "follow"
+    }
+  ]
+}
